@@ -1,22 +1,22 @@
 # : 실시간 트위치 시청자수 Top 5
 
-**1.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_zackrawrr-320x180.jpg)](https://twitch.tv/zackrawrr)
-**[[DROPS ON] UNBANNED GTA 6 RELEASE STREAM FOREVER WOW BIG DAY HUGE DRAMA NEW GAMES BIG NEWS !restedXP | @asmongold247](https://twitch.tv/zackrawrr)** by **zackrawrr**<br>41,947명 시청  - Just Chatting
+**1.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_theburntpeanut-320x180.jpg)](https://twitch.tv/TheBurntPeanut)
+**[HALO CUSTOM GAMES | THE CLASSICS | HUTCHMF X SUMMIT X CLOAKZY X H20 X KONA X GIMMICK X PHEETUS X JOHN X HABIBI | #BUNGULATE](https://twitch.tv/TheBurntPeanut)** by **TheBurntPeanut**<br>36,825명 시청  - Halo Infinite
 
-**2.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_ta_samaya_lera-320x180.jpg)](https://twitch.tv/ta_samaya_lera)
-**[|!DROPS играю ТУРНИР Golden Coin 2 | !гирап !steam !ТГ |СКРИМЕР Донат-333р./444р./666р./1111р/5555р.|](https://twitch.tv/ta_samaya_lera)** by **ta_samaya_lera**<br>39,819명 시청  - Escape from Tarkov
+**2.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_hasanabi-320x180.jpg)](https://twitch.tv/HasanAbi)
+**[QUAKING IN LA🚉SATURDAY FUNDAY🚉GTA6 VICE CITY CH4🚉HOLIDAY HASSY🚉EARTHQUAKE🚉🗽CHIRLA AND NILC🗽 !donate](https://twitch.tv/HasanAbi)** by **HasanAbi**<br>19,075명 시청  - Grand Theft Auto VI
 
-**3.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_rubius-320x180.jpg)](https://twitch.tv/Rubius)
-**[🦎DROPS🦎ESPECIAL EASTER EGGS🦎SECRETOS GTA VI🦎MOAR HISTORIA🦎MOAR OPEN WORLD🦎MOAR COCHES🦎](https://twitch.tv/Rubius)** by **Rubius**<br>37,495명 시청  - Grand Theft Auto VI
+**3.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_xqc-320x180.jpg)](https://twitch.tv/xQc)
+**[🤖LIVE🤖CLICK🤖HERE🤖BACK IN VICE CITY🤖COOL🤖DRAMA🤖NEWS🤖VIDEOS🤖REACTS🤖GAMES🤖STUFF🤖LOCK IT IN🤖CUZZO🤖](https://twitch.tv/xQc)** by **xQc**<br>18,902명 시청  - ROB RUN
 
-**4.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_jynxzi-320x180.jpg)](https://twitch.tv/Jynxzi)
-**[[689/730] 🏆 JYNXZI CUP w/ JYNXZI ESPORTS 🏆](https://twitch.tv/Jynxzi)** by **Jynxzi**<br>28,617명 시청  - Rainbow Six Siege
+**4.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_lacy-320x180.jpg)](https://twitch.tv/Lacy)
+**[🔴 ANOTHER DAY, ANOTHER STREAM 🔴 $20K CARD OPENING OMG 🔴 VALORANT TOURNEY TOMORROW 🔴 CHRISTMAS SEASON 🔴 !CLIPPING !GIVEAWAY](https://twitch.tv/Lacy)** by **Lacy**<br>15,284명 시청  - Just Chatting
 
-**5.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_hasanabi-320x180.jpg)](https://twitch.tv/HasanAbi)
-**[QUAKING IN LA🚉SATURDAY FUNDAY🚉GTA6 VICE CITY CH4🚉HOLIDAY HASSY🚉EARTHQUAKE🚉🗽CHIRLA AND NILC🗽 !donate](https://twitch.tv/HasanAbi)** by **HasanAbi**<br>27,388명 시청  - Just Chatting
+**5.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_jasontheween-320x180.jpg)](https://twitch.tv/jasontheween)
+**[🔴VAL WITH THE BOIS🔴SURVIVED THE EARTHQUAKE🔴VALORANT TOURNAMENT TMR🔴EPICNESS🔴JOIN JOIN🔴](https://twitch.tv/jasontheween)** by **jasontheween**<br>14,919명 시청  - VALORANT
 
 
 ---
-: 마지막 업데이트: 2026-11-28 21:58 UTC
+: 마지막 업데이트: 2026-11-29 02:51 UTC
 
 Powered by [Twitch API](https://dev.twitch.tv/docs/api/reference) · 자동화 봇
