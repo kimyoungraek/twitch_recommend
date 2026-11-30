@@ -1,22 +1,22 @@
 # : 실시간 트위치 시청자수 Top 5
 
-**1.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_nix-320x180.jpg)](https://twitch.tv/Nix)
-**[Team Yandex vs Team Liquid bo5 1:2 BLAST SLAM IX Grand Final](https://twitch.tv/Nix)** by **Nix**<br>66,250명 시청  - Dota 2
+**1.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_zackrawrr-320x180.jpg)](https://twitch.tv/zackrawrr)
+**[[DROPS ON] UNBANNED GTA 6 RELEASE STREAM FOREVER WOW BIG DAY HUGE DRAMA NEW GAMES BIG NEWS !restedXP | @asmongold247](https://twitch.tv/zackrawrr)** by **zackrawrr**<br>34,217명 시청  - Grand Theft Auto VI
 
-**2.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_elxokas-320x180.jpg)](https://twitch.tv/elxokas)
-**[🇪🇸LAS ELECCIONES🇪🇸HOY ECHAMOS A ESTOS PARÁSITOS DEL GOBIERNO🇪🇸POSIBLE PUCHERAZO?🇪🇸TÚ SHHHHH CALLADITA🇪🇸](https://twitch.tv/elxokas)** by **elxokas**<br>44,845명 시청  - Just Chatting
+**2.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_rubius-320x180.jpg)](https://twitch.tv/Rubius)
+**[🚨PON COCOTEO🚨VISITA A MANDY🚨DUCHATE🚨VE AL TACON🚨PON COCOTEO🚨VISITA A MANDY🚨DUCHATE🚨VE AL TACON🚨PON COCOTEO🚨VISITA A MANDY🚨DUCHATE](https://twitch.tv/Rubius)** by **Rubius**<br>31,813명 시청  - Grand Theft Auto VI
 
-**3.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_papaplatte-320x180.jpg)](https://twitch.tv/Papaplatte)
-**[🟥 EINGESCHULT - Schaffen wir das Abi 🟥 MIT MASHA CLASH ROYALE ZOCKEN 🟥](https://twitch.tv/Papaplatte)** by **Papaplatte**<br>34,709명 시청  - Special Events
+**3.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_stableronaldo-320x180.jpg)](https://twitch.tv/stableronaldo)
+**[🟥$25K VAL TOURNEY 🟥TEAM MARVED🟥JASON TOURNEY🟥WINNING IT ALL 🟥 IM A GAMER 🟥DROPS 🟥 NICE 🟥[twitter/insta stableronaldo] !po !com !sub](https://twitch.tv/stableronaldo)** by **stableronaldo**<br>27,851명 시청  - VALORANT
 
-**4.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_rubius-320x180.jpg)](https://twitch.tv/Rubius)
-**[🚨PON COCOTEO🚨VISITA A MANDY🚨DUCHATE🚨VE AL TACON🚨PON COCOTEO🚨VISITA A MANDY🚨DUCHATE🚨VE AL TACON🚨PON COCOTEO🚨VISITA A MANDY🚨DUCHATE](https://twitch.tv/Rubius)** by **Rubius**<br>32,684명 시청  - Grand Theft Auto VI
+**4.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_hasanabi-320x180.jpg)](https://twitch.tv/HasanAbi)
+**[QUAKING IN LA🚉SUNDAY FUNDAY🚉GTA6 VICE CITY CH4🚉HOLIDAY HASSY🚉EARTHQUAKE🚉🗽CHIRLA AND NILC🗽 !donate](https://twitch.tv/HasanAbi)** by **HasanAbi**<br>21,516명 시청  - Grand Theft Auto VI
 
-**5.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_zackrawrr-320x180.jpg)](https://twitch.tv/zackrawrr)
-**[[DROPS ON] UNBANNED GTA 6 RELEASE STREAM FOREVER WOW BIG DAY HUGE DRAMA NEW GAMES BIG NEWS !restedXP | @asmongold247](https://twitch.tv/zackrawrr)** by **zackrawrr**<br>30,869명 시청  - Just Chatting
+**5.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_jasontheween-320x180.jpg)](https://twitch.tv/jasontheween)
+**[🏆BIGGEST VAL CREATOR TOURNAMENT🏆HUGE MASSIVE PRIZE POOL🏆GAME DAY🏆TIME TO WIN🏆BACK TO MY ROOTS🏆](https://twitch.tv/jasontheween)** by **jasontheween**<br>15,805명 시청  - VALORANT
 
 
 ---
-: 마지막 업데이트: 2026-11-29 19:46 UTC
+: 마지막 업데이트: 2026-11-30 01:44 UTC
 
 Powered by [Twitch API](https://dev.twitch.tv/docs/api/reference) · 자동화 봇
