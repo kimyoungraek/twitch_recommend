@@ -1,22 +1,22 @@
 # : 실시간 트위치 시청자수 Top 5
 
-**1.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_kabam-320x180.jpg)](https://twitch.tv/Kabam)
-**[DECEMBER LIVESTREAM - THE BATTLEREALM CALLS | Marvel Contest of Champions](https://twitch.tv/Kabam)** by **Kabam**<br>43,149명 시청  - MARVEL Contest of Champions
+**1.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_jynxzi-320x180.jpg)](https://twitch.tv/Jynxzi)
+**[[695/730] ⭐️ LAS VEGAS IRL STREAM ⭐️ DAY 1 of 2 ⭐️](https://twitch.tv/Jynxzi)** by **Jynxzi**<br>44,640명 시청  - IRL
 
-**2.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_chess-320x180.jpg)](https://twitch.tv/Chess)
-**[Salesforce FIDE World Championship 2026 Game 9: GUKESH v. SINDAROV! 6 Games Left, 1 Chess Crown!](https://twitch.tv/Chess)** by **Chess**<br>28,169명 시청  - Chess
+**2.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_stableronaldo-320x180.jpg)](https://twitch.tv/stableronaldo)
+**[🟩 VEGAS 🟩 JOE BART X JYNXZI X LOS POLLOS 🟩 GAMBLING IT ALL 🟩 IRL 🟩 GOOD VIBES JOIN UP 🟩 [twitter/insta stableronaldo] !po !com !sub](https://twitch.tv/stableronaldo)** by **stableronaldo**<br>42,590명 시청  - Just Chatting
 
-**3.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_deepins02-320x180.jpg)](https://twitch.tv/deepins02)
-**[[вы сами хотите чтобы я ЭТО смотрел] | !tg](https://twitch.tv/deepins02)** by **deepins02**<br>22,038명 시청  - Just Chatting
+**3.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_zackrawrr-320x180.jpg)](https://twitch.tv/zackrawrr)
+**[[DROPS ON] UNBANNED GTA 6 PC GAME SHOW FOREVER WOW BIG DAY HUGE DRAMA NEW GAMES BIG NEWS !restedXP | @asmongold247](https://twitch.tv/zackrawrr)** by **zackrawrr**<br>35,669명 시청  - Grand Theft Auto VI
 
-**4.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_ramzes-320x180.jpg)](https://twitch.tv/ramzes)
-**[Team Liquid [1:1] OG | DreamLeague S30: Group Stage | bo3 | \w @icebergdoto   !tg !win !ggsel](https://twitch.tv/ramzes)** by **ramzes**<br>19,281명 시청  - Dota 2
+**4.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_joe_bartolozzi-320x180.jpg)](https://twitch.tv/Joe_Bartolozzi)
+**[LAS VEGAS DEGEN ACTIVITES W/JYNXZI, LOSPOLLOSTV, STABLERONALDO.](https://twitch.tv/Joe_Bartolozzi)** by **Joe_Bartolozzi**<br>26,596명 시청  - IRL
 
-**5.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_indegnasen0706-320x180.jpg)](https://twitch.tv/布団ちゃんと申します)
-**[ＤＱＭ４ 人生縛りで行きます ネタバレ禁止← この動画で利用している株式会社スクウェア・エニックスを代表とする共同著作者が権利を所有する著作物及びスギヤマ工房有限会社が権利を所有する楽曲の転載・配布は禁止いたします。 © ARMOR PROJECT/BIRD←布団ちゃんと申します](https://twitch.tv/布団ちゃんと申します)** by **布団ちゃんと申します**<br>19,039명 시청  - DRAGON QUEST MONSTERS: The Withered World
+**5.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_ow_esports-320x180.jpg)](https://twitch.tv/ow_esports)
+**[[DROPS][REBROADCAST] OWCS World Finals | Day 3](https://twitch.tv/ow_esports)** by **ow_esports**<br>22,353명 시청  - Overwatch
 
 
 ---
-: 마지막 업데이트: 2026-12-04 17:36 UTC
+: 마지막 업데이트: 2026-12-05 00:26 UTC
 
 Powered by [Twitch API](https://dev.twitch.tv/docs/api/reference) · 자동화 봇
