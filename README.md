@@ -1,22 +1,22 @@
 # : 실시간 트위치 시청자수 Top 5
 
-**1.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_kato_junichi0817-320x180.jpg)](https://twitch.tv/加藤純一うん〇ちゃん)
-**[VCT 2027 Pacific Kickoff Japan Qualifier Playoffs SEMIFINALS - MRG vs REJECT](https://twitch.tv/加藤純一うん〇ちゃん)** by **加藤純一うん〇ちゃん**<br>56,542명 시청  - VALORANT
+**1.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_typicalgamer-320x180.jpg)](https://twitch.tv/TypicalGamer)
+**[(!DROPS ON) 🔴 WATCH 2 HOURS = FREE GOLD SKIN! 🔴 FIND GOLD SKIN = $1,000 GIVEAWAY 🔴 DAY 9 of 10 MARATHON! 🔴 !piratetoken](https://twitch.tv/TypicalGamer)** by **TypicalGamer**<br>248,845명 시청  - Fortnite
 
-**2.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_strogo-320x180.jpg)](https://twitch.tv/StRoGo)
-**[🔴NAVI 0:0 BB | PGL Major Singapore 2026 Stage 3 | @m3wsu | !бот !скидка](https://twitch.tv/StRoGo)** by **StRoGo**<br>36,257명 시청  - Counter-Strike
+**2.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_caedrel-320x180.jpg)](https://twitch.tv/Caedrel)
+**[🔴T1 VS KC RED BULL LEAGUE OF ITS OWN🔴](https://twitch.tv/Caedrel)** by **Caedrel**<br>79,311명 시청  - League of Legends
 
-**3.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_stableronaldo-320x180.jpg)](https://twitch.tv/stableronaldo)
-**[🟩 VEGAS 🟩 JOE BART X JYNXZI X LOS POLLOS 🟩 GAMBLING IT ALL 🟩 IRL 🟩 GOOD VIBES JOIN UP 🟩 [twitter/insta stableronaldo] !po !com !sub](https://twitch.tv/stableronaldo)** by **stableronaldo**<br>34,449명 시청  - Just Chatting
+**3.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_nickeh30-320x180.jpg)](https://twitch.tv/NickEh30)
+**[FREE GOLD SKIN DROPS - FORTNITE LIVE EVENT + NEW SEASON | use code NickEh30 #EpicPartner](https://twitch.tv/NickEh30)** by **NickEh30**<br>55,239명 시청  - Fortnite
 
-**4.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_ow_esports-320x180.jpg)](https://twitch.tv/ow_esports)
-**[[DROPS] OWCS World Finals | Day 4](https://twitch.tv/ow_esports)** by **ow_esports**<br>30,297명 시청  - Overwatch
+**4.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_pietsmiet-320x180.jpg)](https://twitch.tv/PietSmiet)
+**[🔥 Friendly Fire 12 🔥(15-03 Uhr) | !spenden !magic !lvm !pizza !xbox !holy !razer !beyerdynamic !merch](https://twitch.tv/PietSmiet)** by **PietSmiet**<br>49,510명 시청  - Special Events
 
-**5.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_joe_bartolozzi-320x180.jpg)](https://twitch.tv/Joe_Bartolozzi)
-**[LAS VEGAS DEGEN ACTIVITES W/JYNXZI, LOSPOLLOSTV, STABLERONALDO.](https://twitch.tv/Joe_Bartolozzi)** by **Joe_Bartolozzi**<br>27,522명 시청  - IRL
+**5.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_happyhappygal-320x180.jpg)](https://twitch.tv/HappyHappyGal)
+**[DROPS ON! Free Gold Skin! Power Hour! New Season! 📢](https://twitch.tv/HappyHappyGal)** by **HappyHappyGal**<br>41,684명 시청  - Fortnite
 
 
 ---
-: 마지막 업데이트: 2026-12-05 08:39 UTC
+: 마지막 업데이트: 2026-12-05 17:38 UTC
 
 Powered by [Twitch API](https://dev.twitch.tv/docs/api/reference) · 자동화 봇
