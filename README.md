@@ -1,22 +1,22 @@
 # : 실시간 트위치 시청자수 Top 5
 
-**1.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_theburntpeanut-320x180.jpg)](https://twitch.tv/TheBurntPeanut)
-**[NEW BEGINNINGS | SLUR SATURDAY | 100% NO GAMBLE WIPE (MAYBE) | w/ HutchMF | NEW WIPE | THE DYNASTY BEGINS | #BUNGULATE](https://twitch.tv/TheBurntPeanut)** by **TheBurntPeanut**<br>41,486명 시청  - ROB RUN
+**1.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_strogo-320x180.jpg)](https://twitch.tv/StRoGo)
+**[🔴SPIRIT 1:1 MOUZ | PGL Major Singapore 2026 Stage 3 | @m3wsu !бот !скидка](https://twitch.tv/StRoGo)** by **StRoGo**<br>102,008명 시청  - Counter-Strike
 
-**2.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_stableronaldo-320x180.jpg)](https://twitch.tv/stableronaldo)
-**[🟩 VEGAS DAY 2 🟩 JOE BART JYNXZI LOS POLLOS 🟩 WILL WE LOSE 🟩 LETS FIND OUT 🟩 PLEASE 🟩 [twitter/insta stableronaldo] !po !com !sub](https://twitch.tv/stableronaldo)** by **stableronaldo**<br>39,770명 시청  - Just Chatting
+**2.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_pgl-320x180.jpg)](https://twitch.tv/PGL)
+**[MOUZ vs. Team Spirit - PGL Major Singapore 2026 - Stage 3 - Round 5 - Elimination Match](https://twitch.tv/PGL)** by **PGL**<br>75,430명 시청  - Counter-Strike
 
-**3.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_joe_bartolozzi-320x180.jpg)](https://twitch.tv/Joe_Bartolozzi)
-**[DAY 2 | LAS VEGAS DEGEN ACTIVITES W/ JYNXZI, LOSPOLLOSTV, STABLERONALDO](https://twitch.tv/Joe_Bartolozzi)** by **Joe_Bartolozzi**<br>34,742명 시청  - IRL
+**3.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_bysl4m-320x180.jpg)](https://twitch.tv/bySL4M)
+**[MOUZ [1:1] Spirit | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 5 | @bySL4M @WorldEdit @chopperinho](https://twitch.tv/bySL4M)** by **bySL4M**<br>42,664명 시청  - Counter-Strike
 
-**4.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_jynxzi-320x180.jpg)](https://twitch.tv/Jynxzi)
-**[[696/730] ⭐️ LAS VEGAS IRL STREAM ⭐️ DAY 2 ⭐️](https://twitch.tv/Jynxzi)** by **Jynxzi**<br>34,157명 시청  - IRL
+**4.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_kato_junichi0817-320x180.jpg)](https://twitch.tv/加藤純一うん〇ちゃん)
+**[ドラクエモンスターズ４をやっていく３日目](https://twitch.tv/加藤純一うん〇ちゃん)** by **加藤純一うん〇ちゃん**<br>41,176명 시청  - DRAGON QUEST MONSTERS: The Withered World
 
-**5.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_typicalgamer-320x180.jpg)](https://twitch.tv/TypicalGamer)
-**[(!DROPS ON) 🔴 WATCH 2 HOURS = FREE GOLD SKIN! 🔴 DAY 9 of 10 MARATHON! 🔴 !piratetoken](https://twitch.tv/TypicalGamer)** by **TypicalGamer**<br>33,281명 시청  - Fortnite
+**5.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_ohnepixel-320x180.jpg)](https://twitch.tv/ohnePixel)
+**[🔴SPIRIT (1:1) MOUZ [ELIM] PGL MAJOR SINGAPORE 2026🔴](https://twitch.tv/ohnePixel)** by **ohnePixel**<br>39,566명 시청  - Counter-Strike
 
 
 ---
-: 마지막 업데이트: 2026-12-06 05:09 UTC
+: 마지막 업데이트: 2026-12-06 14:58 UTC
 
 Powered by [Twitch API](https://dev.twitch.tv/docs/api/reference) · 자동화 봇
