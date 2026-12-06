@@ -1,22 +1,22 @@
 # : 실시간 트위치 시청자수 Top 5
 
-**1.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_strogo-320x180.jpg)](https://twitch.tv/StRoGo)
-**[🔴SPIRIT 1:1 MOUZ | PGL Major Singapore 2026 Stage 3 | @m3wsu !бот !скидка](https://twitch.tv/StRoGo)** by **StRoGo**<br>102,008명 시청  - Counter-Strike
+**1.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_illojuan-320x180.jpg)](https://twitch.tv/IlloJuan)
+**[HOY FULL HISTORIA 💅🏻 DÉCIMO DÍA 📆 LA SERIE INFINITA 🐐 - Grand Theft Auto VI #10](https://twitch.tv/IlloJuan)** by **IlloJuan**<br>51,712명 시청  - Grand Theft Auto VI
 
-**2.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_pgl-320x180.jpg)](https://twitch.tv/PGL)
-**[MOUZ vs. Team Spirit - PGL Major Singapore 2026 - Stage 3 - Round 5 - Elimination Match](https://twitch.tv/PGL)** by **PGL**<br>75,430명 시청  - Counter-Strike
+**2.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_zackrawrr-320x180.jpg)](https://twitch.tv/zackrawrr)
+**[[DROPS ON] UNBANNED FOREVER WOW BIG DAY HUGE DRAMA NEW GAMES BIG NEWS !restedXP | @asmongold247](https://twitch.tv/zackrawrr)** by **zackrawrr**<br>43,355명 시청  - Just Chatting
 
-**3.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_bysl4m-320x180.jpg)](https://twitch.tv/bySL4M)
-**[MOUZ [1:1] Spirit | PGL Major Singapore 2026 Stage 3 | КРИВОЙ ЭФИР | Day 5 | @bySL4M @WorldEdit @chopperinho](https://twitch.tv/bySL4M)** by **bySL4M**<br>42,664명 시청  - Counter-Strike
+**3.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_stableronaldo-320x180.jpg)](https://twitch.tv/stableronaldo)
+**[🟥TRYING FORTNITE INFINTE w/ @CLIX & @LACY 🟥#EpicPartner #Fortnite🟥BEST DROPS🟥2 HOUR = FREE GOLD SKIN🟥[twitter/insta stableronaldo] !po !sub](https://twitch.tv/stableronaldo)** by **stableronaldo**<br>36,003명 시청  - Fortnite
 
-**4.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_kato_junichi0817-320x180.jpg)](https://twitch.tv/加藤純一うん〇ちゃん)
-**[ドラクエモンスターズ４をやっていく３日目](https://twitch.tv/加藤純一うん〇ちゃん)** by **加藤純一うん〇ちゃん**<br>41,176명 시청  - DRAGON QUEST MONSTERS: The Withered World
+**4.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_typicalgamer-320x180.jpg)](https://twitch.tv/TypicalGamer)
+**[(!DROPS ON) 🔴 WATCH 2 HOURS = FREE GOLD SKIN! 🔴 DAY 10 of 10 MARATHON! 🔴 !piratetoken](https://twitch.tv/TypicalGamer)** by **TypicalGamer**<br>33,471명 시청  - Fortnite
 
-**5.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_ohnepixel-320x180.jpg)](https://twitch.tv/ohnePixel)
-**[🔴SPIRIT (1:1) MOUZ [ELIM] PGL MAJOR SINGAPORE 2026🔴](https://twitch.tv/ohnePixel)** by **ohnePixel**<br>39,566명 시청  - Counter-Strike
+**5.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_tumblurr-320x180.jpg)](https://twitch.tv/Tumblurr)
+**[🏆TORNEO RADIOATTIVO☢️ NUOVO⁉️ SECONDA QUALIFICA PER IL 14😡🙏REACTIONS FOLLI🙏](https://twitch.tv/Tumblurr)** by **Tumblurr**<br>32,969명 시청  - Fall Guys
 
 
 ---
-: 마지막 업데이트: 2026-12-06 14:58 UTC
+: 마지막 업데이트: 2026-12-06 22:15 UTC
 
 Powered by [Twitch API](https://dev.twitch.tv/docs/api/reference) · 자동화 봇
