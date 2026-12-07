@@ -1,22 +1,22 @@
 # : 실시간 트위치 시청자수 Top 5
 
-**1.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_caseoh_-320x180.jpg)](https://twitch.tv/caseoh_)
-**[🟨LOSING MY MIND🟨](https://twitch.tv/caseoh_)** by **caseoh_**<br>48,649명 시청  - Just Chatting
+**1.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_kato_junichi0817-320x180.jpg)](https://twitch.tv/加藤純一うん〇ちゃん)
+**[ドラクエモンスターズ4をやっていく 4日目](https://twitch.tv/加藤純一うん〇ちゃん)** by **加藤純一うん〇ちゃん**<br>42,087명 시청  - DRAGON QUEST MONSTERS: The Withered World
 
-**2.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_jynxzi-320x180.jpg)](https://twitch.tv/Jynxzi)
-**[[697/730] ⭐️ IM BACK HOME ⭐️ WE NEED TO TALK ⭐️](https://twitch.tv/Jynxzi)** by **Jynxzi**<br>37,159명 시청  - Just Chatting
+**2.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_fps_shaka-320x180.jpg)](https://twitch.tv/fps_shaka)
+**[バ〇ピラミッド](https://twitch.tv/fps_shaka)** by **fps_shaka**<br>22,659명 시청  - How They Built the Pyramids
 
-**3.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_xqc-320x180.jpg)](https://twitch.tv/xQc)
-**[4908304982309495798598475934795634586754572](https://twitch.tv/xQc)** by **xQc**<br>19,315명 시청  - ROB RUN
+**3.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_worldoftanks-320x180.jpg)](https://twitch.tv/WorldofTanks)
+**[[TANKMAS MYSTERY DROPS] Tankmas Day 6 with CaptTyto](https://twitch.tv/WorldofTanks)** by **WorldofTanks**<br>21,153명 시청  - World of Tanks
 
-**4.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_typicalgamer-320x180.jpg)](https://twitch.tv/TypicalGamer)
-**[(!DROPS ON) 🔴 WATCH 2 HOURS = FREE GOLD SKIN! 🔴 DAY 10 of 10 MARATHON! 🔴 !piratetoken](https://twitch.tv/TypicalGamer)** by **TypicalGamer**<br>18,970명 시청  - Fortnite
+**4.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_caedrel-320x180.jpg)](https://twitch.tv/Caedrel)
+**[🔴HES ACTUALLY HOME AND STREAMING AGAIN 😭😭😭😭🔴](https://twitch.tv/Caedrel)** by **Caedrel**<br>19,433명 시청  - League of Legends
 
-**5.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_2xrakai-320x180.jpg)](https://twitch.tv/2xRaKai)
-**[🔒INSANE🔒sunday🔒LOCK🔒IN🔒CLICK🔒HERE🔒ASAP🔒REECE LAST DAY🔒25XX🔒Good VIBES🔒](https://twitch.tv/2xRaKai)** by **2xRaKai**<br>12,840명 시청  - Just Chatting
+**5.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_indegnasen0706-320x180.jpg)](https://twitch.tv/布団ちゃんと申します)
+**[ドラゴンクエストモンスターズ４ ４日目 この動画で利用している株式会社スクウェア・エニックスを代表とする共同著作者が権利を所有する著作物及びスギヤマ工房有限会社が権利を所有する楽曲の転載・配布は禁止いたします。 © ARMOR PROJECT/BIRD STUDIO/SQU←雑談](https://twitch.tv/布団ちゃんと申します)** by **布団ちゃんと申します**<br>18,442명 시청  - DRAGON QUEST MONSTERS: The Withered World
 
 
 ---
-: 마지막 업데이트: 2026-12-07 03:55 UTC
+: 마지막 업데이트: 2026-12-07 14:31 UTC
 
 Powered by [Twitch API](https://dev.twitch.tv/docs/api/reference) · 자동화 봇
