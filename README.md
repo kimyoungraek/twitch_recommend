@@ -1,22 +1,22 @@
 # : 실시간 트위치 시청자수 Top 5
 
-**1.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_illojuan-320x180.jpg)](https://twitch.tv/IlloJuan)
-**[HOY FULL HISTORIA 💅🏻 DÉCIMO DÍA 📆 LA SERIE INFINITA 🐐 - Grand Theft Auto VI #10](https://twitch.tv/IlloJuan)** by **IlloJuan**<br>51,712명 시청  - Grand Theft Auto VI
+**1.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_caseoh_-320x180.jpg)](https://twitch.tv/caseoh_)
+**[🟨LOSING MY MIND🟨](https://twitch.tv/caseoh_)** by **caseoh_**<br>48,649명 시청  - Just Chatting
 
-**2.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_zackrawrr-320x180.jpg)](https://twitch.tv/zackrawrr)
-**[[DROPS ON] UNBANNED FOREVER WOW BIG DAY HUGE DRAMA NEW GAMES BIG NEWS !restedXP | @asmongold247](https://twitch.tv/zackrawrr)** by **zackrawrr**<br>43,355명 시청  - Just Chatting
+**2.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_jynxzi-320x180.jpg)](https://twitch.tv/Jynxzi)
+**[[697/730] ⭐️ IM BACK HOME ⭐️ WE NEED TO TALK ⭐️](https://twitch.tv/Jynxzi)** by **Jynxzi**<br>37,159명 시청  - Just Chatting
 
-**3.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_stableronaldo-320x180.jpg)](https://twitch.tv/stableronaldo)
-**[🟥TRYING FORTNITE INFINTE w/ @CLIX & @LACY 🟥#EpicPartner #Fortnite🟥BEST DROPS🟥2 HOUR = FREE GOLD SKIN🟥[twitter/insta stableronaldo] !po !sub](https://twitch.tv/stableronaldo)** by **stableronaldo**<br>36,003명 시청  - Fortnite
+**3.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_xqc-320x180.jpg)](https://twitch.tv/xQc)
+**[4908304982309495798598475934795634586754572](https://twitch.tv/xQc)** by **xQc**<br>19,315명 시청  - ROB RUN
 
 **4.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_typicalgamer-320x180.jpg)](https://twitch.tv/TypicalGamer)
-**[(!DROPS ON) 🔴 WATCH 2 HOURS = FREE GOLD SKIN! 🔴 DAY 10 of 10 MARATHON! 🔴 !piratetoken](https://twitch.tv/TypicalGamer)** by **TypicalGamer**<br>33,471명 시청  - Fortnite
+**[(!DROPS ON) 🔴 WATCH 2 HOURS = FREE GOLD SKIN! 🔴 DAY 10 of 10 MARATHON! 🔴 !piratetoken](https://twitch.tv/TypicalGamer)** by **TypicalGamer**<br>18,970명 시청  - Fortnite
 
-**5.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_tumblurr-320x180.jpg)](https://twitch.tv/Tumblurr)
-**[🏆TORNEO RADIOATTIVO☢️ NUOVO⁉️ SECONDA QUALIFICA PER IL 14😡🙏REACTIONS FOLLI🙏](https://twitch.tv/Tumblurr)** by **Tumblurr**<br>32,969명 시청  - Fall Guys
+**5.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_2xrakai-320x180.jpg)](https://twitch.tv/2xRaKai)
+**[🔒INSANE🔒sunday🔒LOCK🔒IN🔒CLICK🔒HERE🔒ASAP🔒REECE LAST DAY🔒25XX🔒Good VIBES🔒](https://twitch.tv/2xRaKai)** by **2xRaKai**<br>12,840명 시청  - Just Chatting
 
 
 ---
-: 마지막 업데이트: 2026-12-06 22:15 UTC
+: 마지막 업데이트: 2026-12-07 03:55 UTC
 
 Powered by [Twitch API](https://dev.twitch.tv/docs/api/reference) · 자동화 봇
