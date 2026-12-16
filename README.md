@@ -1,22 +1,22 @@
 # : 실시간 트위치 시청자수 Top 5
 
-**1.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_buster-320x180.jpg)](https://twitch.tv/buster)
-**[WINLINE SLAY 2026](https://twitch.tv/buster)** by **buster**<br>1,060,737명 시청  - Just Chatting
+**1.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_tumblurr-320x180.jpg)](https://twitch.tv/Tumblurr)
+**[🏡🏆IL TORNEO IMPOSSIBILISTICO IRL🏆🏡 [GIORNO 3]](https://twitch.tv/Tumblurr)** by **Tumblurr**<br>51,878명 시청  - Rocket League
 
-**2.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_eliasn97-320x180.jpg)](https://twitch.tv/eliasn97)
-**[ARK STREAMING VILLA TAG 3 🔥🇪🇸 | !esn !iconleague  !lyora !eligella !gaming !uncut  !clips](https://twitch.tv/eliasn97)** by **eliasn97**<br>30,068명 시청  - ARK: Survival Ascended
+**2.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_zackrawrr-320x180.jpg)](https://twitch.tv/zackrawrr)
+**[[DROPS ON] UNBANNED VIBECODING ROACH SOULS+SILVER PALACE FOREVER WOW BIG DAY HUGE DRAMA NEW GAMES BIG NEWS !restedXP #AD| @asmongold247](https://twitch.tv/zackrawrr)** by **zackrawrr**<br>43,827명 시청  - Just Chatting
 
-**3.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_trymacs-320x180.jpg)](https://twitch.tv/Trymacs)
-**[5 Tage krasseste ARK Lan des Jahres! | !ESN !Wolt !Nobomi !Prepmymeal !Loco !Dolly](https://twitch.tv/Trymacs)** by **Trymacs**<br>29,342명 시청  - ARK: Survival Ascended
+**3.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_hasanabi-320x180.jpg)](https://twitch.tv/HasanAbi)
+**[🗽BP AGENT CHARGED W/ ALEX PRETTI MURDER🗽TAMARA TELLS HER SIDE🗽ITS NOT LOOKING GOOD FOR ETHAN🗽HOGWATCH🗽HOLIDAY HASSY](https://twitch.tv/HasanAbi)** by **HasanAbi**<br>40,022명 시청  - Just Chatting
 
-**4.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_auronplay-320x180.jpg)](https://twitch.tv/auronplay)
-**[❤️‍🩹 SANATORIO CON CAROLA #3 ❤️‍🩹 ¿se viene sorpresa hoy?](https://twitch.tv/auronplay)** by **auronplay**<br>23,287명 시청  - Minecraft
+**4.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_stableronaldo-320x180.jpg)](https://twitch.tv/stableronaldo)
+**[🎄 EYE TRACKER 🎄 COREMAS DAY 3🎄GOOD VIBES 🎄 IRL 🎄 JOIN 🎄 ANNOUNCEMENTS 🎄 WE HERE 🎄   [twitter/insta stableronaldo] !po !com !sub](https://twitch.tv/stableronaldo)** by **stableronaldo**<br>32,749명 시청  - Just Chatting
 
-**5.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_fps_shaka-320x180.jpg)](https://twitch.tv/fps_shaka)
-**[#4](https://twitch.tv/fps_shaka)** by **fps_shaka**<br>22,776명 시청  - Grand Theft Auto V
+**5.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_eliasn97-320x180.jpg)](https://twitch.tv/eliasn97)
+**[ARK STREAMING VILLA TAG 3 🇪🇸🔥 | !esn !iconleague  !lyora !eligella !gaming !uncut  !clips](https://twitch.tv/eliasn97)** by **eliasn97**<br>27,340명 시청  - ARK: Survival Ascended
 
 
 ---
-: 마지막 업데이트: 2026-12-16 17:42 UTC
+: 마지막 업데이트: 2026-12-16 23:40 UTC
 
 Powered by [Twitch API](https://dev.twitch.tv/docs/api/reference) · 자동화 봇
