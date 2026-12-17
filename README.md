@@ -1,22 +1,22 @@
 # : 실시간 트위치 시청자수 Top 5
 
-**1.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_fps_shaka-320x180.jpg)](https://twitch.tv/fps_shaka)
-**[#5](https://twitch.tv/fps_shaka)** by **fps_shaka**<br>30,359명 시청  - Grand Theft Auto V
+**1.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_anarabdullaev-320x180.jpg)](https://twitch.tv/anarabdullaev)
+**[Собираемся в баню /w @misolo3 @kerimch1k @RavshanN @abbasoov , Огр](https://twitch.tv/anarabdullaev)** by **anarabdullaev**<br>29,128명 시청  - IRL
 
-**2.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_kato_junichi0817-320x180.jpg)](https://twitch.tv/加藤純一うん〇ちゃん)
-**[進撃の巨人３をやる5日目](https://twitch.tv/加藤純一うん〇ちゃん)** by **加藤純一うん〇ちゃん**<br>29,726명 시청  - Attack on Titan 3
+**2.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_trymacs-320x180.jpg)](https://twitch.tv/Trymacs)
+**[5 Tage krasseste ARK Lan des Jahres! | !ESN !Wolt !Nobomi !Prepmymeal !Loco !Dolly](https://twitch.tv/Trymacs)** by **Trymacs**<br>28,668명 시청  - ARK: Survival Ascended
 
-**3.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_stylishnoob4-320x180.jpg)](https://twitch.tv/stylishnoob4)
-**[今日も平和なGTA](https://twitch.tv/stylishnoob4)** by **stylishnoob4**<br>16,800명 시청  - Grand Theft Auto V
+**3.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_eliasn97-320x180.jpg)](https://twitch.tv/eliasn97)
+**[ARK STREAMING VILLA TAG 4 🇪🇸🔥 | !esn !iconleague  !lyora !eligella !gaming !uncut  !clips](https://twitch.tv/eliasn97)** by **eliasn97**<br>24,474명 시청  - ARK: Survival Ascended
 
-**4.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_indegnasen0706-320x180.jpg)](https://twitch.tv/布団ちゃんと申します)
-**[下痢便げっそり男](https://twitch.tv/布団ちゃんと申します)** by **布団ちゃんと申します**<br>13,444명 시청  - Just Chatting
+**4.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_fps_shaka-320x180.jpg)](https://twitch.tv/fps_shaka)
+**[#5](https://twitch.tv/fps_shaka)** by **fps_shaka**<br>23,755명 시청  - Grand Theft Auto V
 
-**5.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_caedrel-320x180.jpg)](https://twitch.tv/Caedrel)
-**[🔴HEY CAEDREL WHAT DID YOU WIN YOUR PRO CAREER? NOTHING  ✅🔴](https://twitch.tv/Caedrel)** by **Caedrel**<br>12,183명 시청  - League of Legends
+**5.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_illojuan-320x180.jpg)](https://twitch.tv/IlloJuan)
+**[RECAUDANDO PARA JUEGATERAPIA 🙏🏻 DÍA 12 EN GTA 6 🐊 EASTER EGGS 🐣 O HISTORIA ⭐ - Grand Theft Auto VI #12](https://twitch.tv/IlloJuan)** by **IlloJuan**<br>22,855명 시청  - Grand Theft Auto VI
 
 
 ---
-: 마지막 업데이트: 2026-12-17 11:22 UTC
+: 마지막 업데이트: 2026-12-17 17:29 UTC
 
 Powered by [Twitch API](https://dev.twitch.tv/docs/api/reference) · 자동화 봇
