@@ -1,22 +1,22 @@
 # : 실시간 트위치 시청자수 Top 5
 
-**1.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_anarabdullaev-320x180.jpg)](https://twitch.tv/anarabdullaev)
-**[Собираемся в баню /w @misolo3 @kerimch1k @RavshanN @abbasoov , Огр](https://twitch.tv/anarabdullaev)** by **anarabdullaev**<br>29,128명 시청  - IRL
+**1.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_illojuan-320x180.jpg)](https://twitch.tv/IlloJuan)
+**[RECAUDANDO PARA JUEGATERAPIA 🙏🏻 DÍA 12 EN GTA 6 🐊 EASTER EGGS 🐣 O HISTORIA ⭐ - Grand Theft Auto VI #12](https://twitch.tv/IlloJuan)** by **IlloJuan**<br>45,281명 시청  - Grand Theft Auto VI
 
-**2.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_trymacs-320x180.jpg)](https://twitch.tv/Trymacs)
-**[5 Tage krasseste ARK Lan des Jahres! | !ESN !Wolt !Nobomi !Prepmymeal !Loco !Dolly](https://twitch.tv/Trymacs)** by **Trymacs**<br>28,668명 시청  - ARK: Survival Ascended
+**2.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_tumblurr-320x180.jpg)](https://twitch.tv/Tumblurr)
+**[🏡🏆IL TORNEO IMPOSSIBILISTICO IRL🏆🏡 [GIORNO 4]](https://twitch.tv/Tumblurr)** by **Tumblurr**<br>45,180명 시청  - Rocket League
 
-**3.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_eliasn97-320x180.jpg)](https://twitch.tv/eliasn97)
-**[ARK STREAMING VILLA TAG 4 🇪🇸🔥 | !esn !iconleague  !lyora !eligella !gaming !uncut  !clips](https://twitch.tv/eliasn97)** by **eliasn97**<br>24,474명 시청  - ARK: Survival Ascended
+**3.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_hasanabi-320x180.jpg)](https://twitch.tv/HasanAbi)
+**[TRUMP VETOES EPSTEIN FILES AGAIN🗽TRISHA POD COLLAB🗽ARE WE INVADING CUBA?🗽KLEIN11🗽HOGWATCH🗽HOLIDAY HASSY](https://twitch.tv/HasanAbi)** by **HasanAbi**<br>36,402명 시청  - Just Chatting
 
-**4.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_fps_shaka-320x180.jpg)](https://twitch.tv/fps_shaka)
-**[#5](https://twitch.tv/fps_shaka)** by **fps_shaka**<br>23,755명 시청  - Grand Theft Auto V
+**4.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_leb1ga-320x180.jpg)](https://twitch.tv/Leb1ga)
+**[💥ХАЙПОВЕ КОХАННЯ НА ВИЖИВАННЯ!!!!+збір діткам](https://twitch.tv/Leb1ga)** by **Leb1ga**<br>34,051명 시청  - Just Chatting
 
-**5.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_illojuan-320x180.jpg)](https://twitch.tv/IlloJuan)
-**[RECAUDANDO PARA JUEGATERAPIA 🙏🏻 DÍA 12 EN GTA 6 🐊 EASTER EGGS 🐣 O HISTORIA ⭐ - Grand Theft Auto VI #12](https://twitch.tv/IlloJuan)** by **IlloJuan**<br>22,855명 시청  - Grand Theft Auto VI
+**5.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_eliasn97-320x180.jpg)](https://twitch.tv/eliasn97)
+**[ARK STREAMING VILLA TAG 4 🇪🇸🔥 HEUTE KEIN AMONG | !esn !iconleague  !lyora !eligella !gaming !uncut  !clips](https://twitch.tv/eliasn97)** by **eliasn97**<br>30,349명 시청  - IRL
 
 
 ---
-: 마지막 업데이트: 2026-12-17 17:29 UTC
+: 마지막 업데이트: 2026-12-17 21:40 UTC
 
 Powered by [Twitch API](https://dev.twitch.tv/docs/api/reference) · 자동화 봇
