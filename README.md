@@ -1,22 +1,22 @@
 # : 실시간 트위치 시청자수 Top 5
 
-**1.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_yakw0w-320x180.jpg)](https://twitch.tv/YAKw0w)
-**[🧔🏽‍♂️Папа за работой !tg](https://twitch.tv/YAKw0w)** by **YAKw0w**<br>36,976명 시청  - Just Chatting
+**1.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_kaicenat-320x180.jpg)](https://twitch.tv/KaiCenat)
+**[🎄BUILDING A TREEHOUSE WITH AMP AGAIN🎄CLICK HERE🎄DAY 1/7🎄](https://twitch.tv/KaiCenat)** by **KaiCenat**<br>34,733명 시청  - Just Chatting
 
-**2.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_fps_shaka-320x180.jpg)](https://twitch.tv/fps_shaka)
-**[#6](https://twitch.tv/fps_shaka)** by **fps_shaka**<br>30,381명 시청  - Grand Theft Auto V
+**2.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_dangerlyoha-320x180.jpg)](https://twitch.tv/dangerlyoha)
+**[😎🤙🏿 папа онлайн](https://twitch.tv/dangerlyoha)** by **dangerlyoha**<br>29,281명 시청  - FleshBound
 
-**3.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_ravshann-320x180.jpg)](https://twitch.tv/RavshanN)
-**[🔴 ИРЛ МОСКВА Я ВИДЕЛ АННУ АСТИ w/ @anarabdullaev !тг !бб !yota](https://twitch.tv/RavshanN)** by **RavshanN**<br>19,561명 시청  - IRL
+**3.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_anarabdullaev-320x180.jpg)](https://twitch.tv/anarabdullaev)
+**[Едем кушать /w @RavshanN @paradeev1ch Миша Литвин](https://twitch.tv/anarabdullaev)** by **anarabdullaev**<br>28,997명 시청  - IRL
 
-**4.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_indegnasen0706-320x180.jpg)](https://twitch.tv/布団ちゃんと申します)
-**[深夜焼肉←謎のゲーム１０ミリオンピクセル←魔聖王と申します](https://twitch.tv/布団ちゃんと申します)** by **布団ちゃんと申します**<br>17,121명 시청  - Others
+**4.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_squeezie-320x180.jpg)](https://twitch.tv/Squeezie)
+**[Le premier match de nos joueurs Valorant ! - M8 vs BBL - Project Blender #M8WIN](https://twitch.tv/Squeezie)** by **Squeezie**<br>24,674명 시청  - VALORANT
 
-**5.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_stylishnoob4-320x180.jpg)](https://twitch.tv/stylishnoob4)
-**[れんじろう来店 VCRハイエナかいどうろく](https://twitch.tv/stylishnoob4)** by **stylishnoob4**<br>16,199명 시청  - Grand Theft Auto V
+**5.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_necros-320x180.jpg)](https://twitch.tv/Necros)
+**[[NEW !DROPS ENABLED] THOR SKIN THORSKIN!!! NEW DROPS IN THIS STREAM! I LOVE THOR SKINS!! WHATS YOUR FAVORITE THORSKIN??? !thorskin](https://twitch.tv/Necros)** by **Necros**<br>23,643명 시청  - Marvel Rivals
 
 
 ---
-: 마지막 업데이트: 2026-12-18 14:34 UTC
+: 마지막 업데이트: 2026-12-18 19:24 UTC
 
 Powered by [Twitch API](https://dev.twitch.tv/docs/api/reference) · 자동화 봇
