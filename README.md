@@ -1,22 +1,22 @@
 # : 실시간 트위치 시청자수 Top 5
 
-**1.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_tumblurr-320x180.jpg)](https://twitch.tv/Tumblurr)
-**[🏡🏆IL TORNEO IMPOSSIBILISTICO IRL🏆🏡 [GIORNO 5]](https://twitch.tv/Tumblurr)** by **Tumblurr**<br>51,646명 시청  - REMATCH
+**1.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_theburntpeanut-320x180.jpg)](https://twitch.tv/TheBurntPeanut)
+**[GOOSE GOOSE DUCK | FRIDAY PARTY GAMES | #BUNGULATE](https://twitch.tv/TheBurntPeanut)** by **TheBurntPeanut**<br>44,008명 시청  - Goose Goose Duck
 
-**2.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_hasanabi-320x180.jpg)](https://twitch.tv/HasanAbi)
-**[🗽KLEIN/11 GETS DARK W DOXXING🗽AMFEST-CHUDFEST🗽HOGWATCH EPSTEIN🗽MILITARY OPERATION AGAINST CUBA?🗽ISRAELI HONEYPOT?🗽HOLIDAY HASSY 🗽](https://twitch.tv/HasanAbi)** by **HasanAbi**<br>37,743명 시청  - Just Chatting
+**2.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_caseoh_-320x180.jpg)](https://twitch.tv/caseoh_)
+**[🟨LOSING MY MIND🟨](https://twitch.tv/caseoh_)** by **caseoh_**<br>31,699명 시청  - Just Chatting
 
-**3.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_kaicenat-320x180.jpg)](https://twitch.tv/KaiCenat)
-**[🎄BUILDING A TREEHOUSE WITH AMP AGAIN🎄CLICK HERE🎄DAY 1/7🎄](https://twitch.tv/KaiCenat)** by **KaiCenat**<br>36,601명 시청  - Just Chatting
+**3.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_stableronaldo-320x180.jpg)](https://twitch.tv/stableronaldo)
+**[🏆CORE BASKETBALL CHAMPIONSHIP🏆 SCORING 100 🏆 WE HERE🏆WHITE ROOM 10 DAYS 🏆 [twitter/insta stableronaldo] !po !com !sub](https://twitch.tv/stableronaldo)** by **stableronaldo**<br>30,726명 시청  - Just Chatting
 
-**4.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_jynxzi-320x180.jpg)](https://twitch.tv/Jynxzi)
-**[[717/730] ♟️ WARMING UP ON CHESS -> JYNXZI vs LUDWIG CHESS 1v1 @ 6:15PM ET ♟️](https://twitch.tv/Jynxzi)** by **Jynxzi**<br>29,843명 시청  - Chess
+**4.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_kato_junichi0817-320x180.jpg)](https://twitch.tv/加藤純一うん〇ちゃん)
+**[RONB RUN 最終章4日目](https://twitch.tv/加藤純一うん〇ちゃん)** by **加藤純一うん〇ちゃん**<br>22,416명 시청  - ROB RUN
 
-**5.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_theburntpeanut-320x180.jpg)](https://twitch.tv/TheBurntPeanut)
-**[iiTzTimmy's $75K MARVEL RIVALS TOURNAMENT | TEAM CAPTAIN PEANUT | #BUNGULATE](https://twitch.tv/TheBurntPeanut)** by **TheBurntPeanut**<br>27,150명 시청  - Marvel Rivals
+**5.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_emiru-320x180.jpg)](https://twitch.tv/Emiru)
+**[HELLO :3 🩵🎁 CHRISTMAS COSPLAY!! :D 🩵🎁 HANGING OUT -> REACTS -> VARIETY GAMING 🩵🎁 GTA VI & POE2 🩵🎁 7TV PAINT GIVEAWAYS 🩵🎁 @EMIRU247](https://twitch.tv/Emiru)** by **Emiru**<br>13,988명 시청  - Grand Theft Auto VI
 
 
 ---
-: 마지막 업데이트: 2026-12-18 23:15 UTC
+: 마지막 업데이트: 2026-12-19 03:24 UTC
 
 Powered by [Twitch API](https://dev.twitch.tv/docs/api/reference) · 자동화 봇
