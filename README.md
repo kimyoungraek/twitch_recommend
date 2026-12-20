@@ -1,22 +1,22 @@
 # : 실시간 트위치 시청자수 Top 5
 
 **1.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_montanablack88-320x180.jpg)](https://twitch.tv/MontanaBlack88)
-**[🎄 WINTEREVENT 4.0 🎁 100.000€+ VERLOSUNG • 500+ GÄSTE WICHTELN ca 20 Uhr • DIE GRÖSSTE WEIHNACHTSSHOW DES JAHRES!](https://twitch.tv/MontanaBlack88)** by **MontanaBlack88**<br>158,468명 시청  - Special Events
+**[🎄 WINTEREVENT 4.0 🎁 100.000€+ VERLOSUNG • 500+ GÄSTE WICHTELN ca 20 Uhr • DIE GRÖSSTE WEIHNACHTSSHOW DES JAHRES!](https://twitch.tv/MontanaBlack88)** by **MontanaBlack88**<br>198,713명 시청  - Special Events
 
-**2.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_kato_junichi0817-320x180.jpg)](https://twitch.tv/加藤純一うん〇ちゃん)
-**[まさかの展開！！あなたは何派？ 進撃の巨人3 実況プレイ7日目](https://twitch.tv/加藤純一うん〇ちゃん)** by **加藤純一うん〇ちゃん**<br>38,746명 시청  - Attack on Titan 3
+**2.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_squeezie-320x180.jpg)](https://twitch.tv/Squeezie)
+**[GENTLE MATES (1) vs (1) SGE : Grande Finale - Project Blender #M8WIN](https://twitch.tv/Squeezie)** by **Squeezie**<br>45,366명 시청  - VALORANT
 
-**3.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_fps_shaka-320x180.jpg)](https://twitch.tv/fps_shaka)
-**[#8](https://twitch.tv/fps_shaka)** by **fps_shaka**<br>32,709명 시청  - Grand Theft Auto V
+**3.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_deepins02-320x180.jpg)](https://twitch.tv/deepins02)
+**[[до нового года 11 дней] | !яндекс !winline !tg](https://twitch.tv/deepins02)** by **deepins02**<br>38,804명 시청  - Just Chatting
 
-**4.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_stylishnoob4-320x180.jpg)](https://twitch.tv/stylishnoob4)
-**[返済完了](https://twitch.tv/stylishnoob4)** by **stylishnoob4**<br>19,948명 시청  - Grand Theft Auto V
+**4.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_evelone2004-320x180.jpg)](https://twitch.tv/evelone2004)
+**[1vs5 в CS2](https://twitch.tv/evelone2004)** by **evelone2004**<br>34,867명 시청  - Counter-Strike
 
-**5.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_canerkrd-320x180.jpg)](https://twitch.tv/canerkrd)
-**[LETS GO TO PARIS DAY 1 |     🟣 !SUB 🟣 !DONATE](https://twitch.tv/canerkrd)** by **canerkrd**<br>19,505명 시청  - IRL
+**5.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_theburntpeanut-320x180.jpg)](https://twitch.tv/TheBurntPeanut)
+**[TFUE'S $100K FORTNITE INVITATIONAL | SUNDAY BONUS STREAM | #BUNGULATE](https://twitch.tv/TheBurntPeanut)** by **TheBurntPeanut**<br>33,289명 시청  - Fortnite
 
 
 ---
-: 마지막 업데이트: 2026-12-20 13:58 UTC
+: 마지막 업데이트: 2026-12-20 18:10 UTC
 
 Powered by [Twitch API](https://dev.twitch.tv/docs/api/reference) · 자동화 봇
