@@ -1,22 +1,22 @@
 # : 실시간 트위치 시청자수 Top 5
 
 **1.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_montanablack88-320x180.jpg)](https://twitch.tv/MontanaBlack88)
-**[🎄 WINTEREVENT 4.0 🎁 100.000€+ VERLOSUNG • 500+ GÄSTE WICHTELN ca 20 Uhr • DIE GRÖSSTE WEIHNACHTSSHOW DES JAHRES!](https://twitch.tv/MontanaBlack88)** by **MontanaBlack88**<br>198,713명 시청  - Special Events
+**[🎄 WINTEREVENT 4.0 🎁 100.000€+ VERLOSUNG • 500+ GÄSTE WICHTELN ca 20 Uhr • DIE GRÖSSTE WEIHNACHTSSHOW DES JAHRES!](https://twitch.tv/MontanaBlack88)** by **MontanaBlack88**<br>249,677명 시청  - Special Events
 
-**2.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_squeezie-320x180.jpg)](https://twitch.tv/Squeezie)
-**[GENTLE MATES (1) vs (1) SGE : Grande Finale - Project Blender #M8WIN](https://twitch.tv/Squeezie)** by **Squeezie**<br>45,366명 시청  - VALORANT
+**2.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_tumblurr-320x180.jpg)](https://twitch.tv/Tumblurr)
+**[[ULTIMO GIORNO] 🏡🏆IL TORNEO IMPOSSIBILISTICO IRL🏆🏡 OGGI VINCIAMO🎉🍾](https://twitch.tv/Tumblurr)** by **Tumblurr**<br>66,873명 시청  - REMATCH
 
-**3.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_deepins02-320x180.jpg)](https://twitch.tv/deepins02)
-**[[до нового года 11 дней] | !яндекс !winline !tg](https://twitch.tv/deepins02)** by **deepins02**<br>38,804명 시청  - Just Chatting
+**3.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_canerkrd-320x180.jpg)](https://twitch.tv/canerkrd)
+**[LETS GO TO PARIS DAY 1 |     🟣 !SUB 🟣 !DONATE](https://twitch.tv/canerkrd)** by **canerkrd**<br>46,228명 시청  - IRL
 
-**4.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_evelone2004-320x180.jpg)](https://twitch.tv/evelone2004)
-**[1vs5 в CS2](https://twitch.tv/evelone2004)** by **evelone2004**<br>34,867명 시청  - Counter-Strike
+**4.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_zackrawrr-320x180.jpg)](https://twitch.tv/zackrawrr)
+**[[DROPS ON] UNBANNED VIBECODING ROACH SOULS+FOREVER WOW BIG DAY HUGE DRAMA NEW GAMES BIG NEWS !restedXP| @asmongold247](https://twitch.tv/zackrawrr)** by **zackrawrr**<br>40,672명 시청  - Just Chatting
 
-**5.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_theburntpeanut-320x180.jpg)](https://twitch.tv/TheBurntPeanut)
-**[TFUE'S $100K FORTNITE INVITATIONAL | SUNDAY BONUS STREAM | #BUNGULATE](https://twitch.tv/TheBurntPeanut)** by **TheBurntPeanut**<br>33,289명 시청  - Fortnite
+**5.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_kaicenat-320x180.jpg)](https://twitch.tv/KaiCenat)
+**[🧑🏾‍🍳CHRISTMAS COOK OFF🧑🏾‍🍳CLICK HERE🧑🏾‍🍳DAY3/7](https://twitch.tv/KaiCenat)** by **KaiCenat**<br>29,530명 시청  - Just Chatting
 
 
 ---
-: 마지막 업데이트: 2026-12-20 18:10 UTC
+: 마지막 업데이트: 2026-12-20 22:02 UTC
 
 Powered by [Twitch API](https://dev.twitch.tv/docs/api/reference) · 자동화 봇
