@@ -1,22 +1,22 @@
 # : 실시간 트위치 시청자수 Top 5
 
-**1.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_summit1g-320x180.jpg)](https://twitch.tv/summit1g)
-**[chillin. - !journey for %10 off - !starforge @StarforgeSystems](https://twitch.tv/summit1g)** by **summit1g**<br>13,643명 시청  - World of Warcraft
+**1.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_eliasn97-320x180.jpg)](https://twitch.tv/eliasn97)
+**[Eligella Padel Cup 🎾🔥 |  !iconleague  !lyora !eligella !gaming !uncut  !clips](https://twitch.tv/eliasn97)** by **eliasn97**<br>41,902명 시청  - Special Events
 
-**2.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_plaqueboymax-320x180.jpg)](https://twitch.tv/PlaqueBoyMax)
-**[REUNITING WITH SILKY](https://twitch.tv/PlaqueBoyMax)** by **PlaqueBoyMax**<br>9,981명 시청  - IRL
+**2.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_deepins02-320x180.jpg)](https://twitch.tv/deepins02)
+**[[до нового года 10 дней] | !тбанк !ростикс !winline !tg](https://twitch.tv/deepins02)** by **deepins02**<br>37,052명 시청  - Just Chatting
 
-**3.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_supertf-320x180.jpg)](https://twitch.tv/supertf)
-**[another great night to spend time with pals and create beautiful memories to last a life time :3](https://twitch.tv/supertf)** by **supertf**<br>8,797명 시청  - Deadlock
+**3.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_kaicenat-320x180.jpg)](https://twitch.tv/KaiCenat)
+**[🍔EXTREME DOUG DOUG CHALLENGE🍔CLICK HERE🍔DAY 4/7🍔](https://twitch.tv/KaiCenat)** by **KaiCenat**<br>29,033명 시청  - Just Chatting
 
-**4.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_batora324-320x180.jpg)](https://twitch.tv/バトラ)
-**[はやくヴェンやりたいが夜まで我慢男](https://twitch.tv/バトラ)** by **バトラ**<br>8,344명 시청  - Super Mario Maker 2
+**4.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_easportsfc-320x180.jpg)](https://twitch.tv/easportsfc)
+**[FC Pro Open Match Day 6 - Group B](https://twitch.tv/easportsfc)** by **easportsfc**<br>26,534명 시청  - EA Sports FC 27
 
-**5.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_tfue-320x180.jpg)](https://twitch.tv/Tfue)
-**[USE CODE TFUE](https://twitch.tv/Tfue)** by **Tfue**<br>8,092명 시청  - Fortnite
+**5.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_stariy_bog-320x180.jpg)](https://twitch.tv/stariy_bog)
+**[1win Streamers League #4 | Stariy Bog Team [0] vs [1] lizok_ssk Team | bo3 | delay 120s !tg !team](https://twitch.tv/stariy_bog)** by **stariy_bog**<br>22,881명 시청  - Dota 2
 
 
 ---
-: 마지막 업데이트: 2026-12-21 08:13 UTC
+: 마지막 업데이트: 2026-12-21 18:28 UTC
 
 Powered by [Twitch API](https://dev.twitch.tv/docs/api/reference) · 자동화 봇
