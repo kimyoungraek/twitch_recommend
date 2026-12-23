@@ -1,22 +1,22 @@
 # : 실시간 트위치 시청자수 Top 5
 
-**1.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_xqc-320x180.jpg)](https://twitch.tv/xQc)
-**[🌫️LIVE🌫️CLICK🌫️AI DRAMA🌫️NEWS🌫️VIDEOS🌫️CLIPS🌫️REACTS🌫️GAMES🌫️MAKING GOTY🌫️LIVE ON AIR🌫️COOL🌫️PULL UP QUICK🌫️BEFORE PC GOES OUT](https://twitch.tv/xQc)** by **xQc**<br>52,999명 시청  - Just Chatting
+**1.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_strogo-320x180.jpg)](https://twitch.tv/StRoGo)
+**[🔴 WW 0:0 Chaos Enforcers | bo3 | MySkill LG UltraGear 1000 Hz Cup 2026 | @m3wsu @keliencs @ryujincs1 @hypetried](https://twitch.tv/StRoGo)** by **StRoGo**<br>15,629명 시청  - Counter-Strike
 
-**2.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_theburntpeanut-320x180.jpg)](https://twitch.tv/TheBurntPeanut)
-**[TESTICULAR-TASTIC PARTY GAMES | We're All In | John x Kona x Panda x Winnie x Pheetus x Drac x Delirious | #BUNGULATE](https://twitch.tv/TheBurntPeanut)** by **TheBurntPeanut**<br>42,262명 시청  - WE'RE ALL IN!
+**2.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_tfue-320x180.jpg)](https://twitch.tv/Tfue)
+**[Jail Time 539 Years](https://twitch.tv/Tfue)** by **Tfue**<br>13,349명 시청  - ROB RUN
 
-**3.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_eliasn97-320x180.jpg)](https://twitch.tv/eliasn97)
-**[WIN CHALLENGE MIT DEN JUNGS 🤬🔥 |  !iconleague  !lyora !eligella !gaming !uncut  !clips](https://twitch.tv/eliasn97)** by **eliasn97**<br>20,524명 시청  - Special Events
+**3.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_theburntpeanut_247-320x180.jpg)](https://twitch.tv/TheBurntPeanut_247)
+**[24/7 @TheBurntPeanut VODS/YT | TARKOV | ARC RAIDERS | SILLY GAMES | BUNGULATORS ONLY CHAT](https://twitch.tv/TheBurntPeanut_247)** by **TheBurntPeanut_247**<br>10,054명 시청  - Always On
 
-**4.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_jasontheween-320x180.jpg)](https://twitch.tv/jasontheween)
-**[⛄JASON X DUB X TBANKS⛄CHRISTMAS VIBES⛄BACK TO ARLINGTON TMR⛄NYC SOON⛄](https://twitch.tv/jasontheween)** by **jasontheween**<br>15,849명 시청  - Just Chatting
+**4.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_xqc247-320x180.jpg)](https://twitch.tv/xQc247)
+**[xQc 24/7 🔴 NoPixel 3.0 Reruns 🔴 XQC Twitch Vod (6/20/2021) [Part 3/3]](https://twitch.tv/xQc247)** by **xQc247**<br>9,892명 시청  - Always On
 
-**5.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_kato_junichi0817-320x180.jpg)](https://twitch.tv/加藤純一うん〇ちゃん)
-**[DBD](https://twitch.tv/加藤純一うん〇ちゃん)** by **加藤純一うん〇ちゃん**<br>15,609명 시청  - Dead by Daylight
+**5.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_stylishnoob4-320x180.jpg)](https://twitch.tv/stylishnoob4)
+**[バジ4行っててアベンジャーズ見れてない](https://twitch.tv/stylishnoob4)** by **stylishnoob4**<br>8,317명 시청  - Just Chatting
 
 
 ---
-: 마지막 업데이트: 2026-12-23 01:54 UTC
+: 마지막 업데이트: 2026-12-23 08:07 UTC
 
 Powered by [Twitch API](https://dev.twitch.tv/docs/api/reference) · 자동화 봇
