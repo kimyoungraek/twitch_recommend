@@ -1,22 +1,22 @@
 # : 실시간 트위치 시청자수 Top 5
 
-**1.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_deepins02-320x180.jpg)](https://twitch.tv/deepins02)
-**[[открытый микрофон] | !тбанк !ростикс !winline !tg](https://twitch.tv/deepins02)** by **deepins02**<br>27,892명 시청  - Just Chatting
+**1.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_kaicenat-320x180.jpg)](https://twitch.tv/KaiCenat)
+**[🎁AMP SECRET SANTA🎁BUYING GIFTS FOR FRIENDS🎁DAY 7/7🎁](https://twitch.tv/KaiCenat)** by **KaiCenat**<br>40,879명 시청  - Just Chatting
 
-**2.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_anarabdullaev-320x180.jpg)](https://twitch.tv/anarabdullaev)
-**[Бой Раха vs Байра /w Огр](https://twitch.tv/anarabdullaev)** by **anarabdullaev**<br>23,262명 시청  - IRL
+**2.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_xqc-320x180.jpg)](https://twitch.tv/xQc)
+**[🎅LIVE🎅DRAMA🎅NEWS🎅CLICK🎅VIBEDEV HERE🎅LOCK IN🎅MAKING THE GAMES🎅COME TO LIFE🎅ROAD TO FINISHED PRODUCT🎅COOL🎅GET MAD AT ME🎅](https://twitch.tv/xQc)** by **xQc**<br>35,734명 시청  - Just Chatting
 
-**3.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_fps_shaka-320x180.jpg)](https://twitch.tv/fps_shaka)
-**[クリスマス発熱男](https://twitch.tv/fps_shaka)** by **fps_shaka**<br>17,977명 시청  - Grand Theft Auto V
+**3.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_stableronaldo-320x180.jpg)](https://twitch.tv/stableronaldo)
+**[🎄 PO BOX 🎄 JOIN NOW 🎄 MERRY CHRISTMAS EVE 🎄 JOIN UP 🎄 GOOD VIBES 🎄 AWESOMENESS 🎄  [twitter/insta stableronaldo] !po !com !sub](https://twitch.tv/stableronaldo)** by **stableronaldo**<br>25,635명 시청  - Just Chatting
 
-**4.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_caedrel-320x180.jpg)](https://twitch.tv/Caedrel)
-**[🔴CHALLENGER RUSHHHHHHHHHH WE MADE IT TO GM SO FARRRRRRRRRRRRRRR MERRYT CHRIOSTMASSSSSSSSSSSSSSSSSS✅✅✅✅ 🔴](https://twitch.tv/Caedrel)** by **Caedrel**<br>17,688명 시청  - League of Legends
+**4.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_hasanabi-320x180.jpg)](https://twitch.tv/HasanAbi)
+**[SOCIALISTMAS🗽2026 BESTS AND WORSTS🗽VAN LATHAN IN THE BUILDING🗽CHUDWATCH🗽HOLIDAY HASSY🗽](https://twitch.tv/HasanAbi)** by **HasanAbi**<br>23,618명 시청  - Just Chatting
 
-**5.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_shadowkekw-320x180.jpg)](https://twitch.tv/shadowkekw)
-**[shadowkek [1:1] aunkere | BETBOOM SB CS #7👉 тг !betboom !торнадо !РО !yota](https://twitch.tv/shadowkekw)** by **shadowkekw**<br>17,190명 시청  - Counter-Strike
+**5.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_egorkreed-320x180.jpg)](https://twitch.tv/egorkreed)
+**[♀️♂️МУЖСКОЕ И ЖЕНСКОЕ C ВЕДУЩЕЙ МЖ - ЮЛЕЙ БАРАНОВСКОЙ!](https://twitch.tv/egorkreed)** by **egorkreed**<br>17,376명 시청  - Just Chatting
 
 
 ---
-: 마지막 업데이트: 2026-12-24 16:57 UTC
+: 마지막 업데이트: 2026-12-24 21:49 UTC
 
 Powered by [Twitch API](https://dev.twitch.tv/docs/api/reference) · 자동화 봇
