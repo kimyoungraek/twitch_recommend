@@ -1,22 +1,22 @@
 # : 실시간 트위치 시청자수 Top 5
 
-**1.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_rtainjapan-320x180.jpg)](https://twitch.tv/RTAinJapan)
-**[Final Fantasy XVI : RTA in Japan Winter 2026](https://twitch.tv/RTAinJapan)** by **RTAinJapan**<br>28,886명 시청  - FINAL FANTASY XVI
+**1.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_theburntpeanut-320x180.jpg)](https://twitch.tv/TheBurntPeanut)
+**[[DROPS] NEW Tarkov Season | Hutch X Cloakzy | SLUR SATURDAY | #BUNGULATE](https://twitch.tv/TheBurntPeanut)** by **TheBurntPeanut**<br>46,964명 시청  - Escape from Tarkov
 
-**2.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_fps_shaka-320x180.jpg)](https://twitch.tv/fps_shaka)
-**[#12](https://twitch.tv/fps_shaka)** by **fps_shaka**<br>27,493명 시청  - Grand Theft Auto V
+**2.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_jynxzi-320x180.jpg)](https://twitch.tv/Jynxzi)
+**[[726/730] 🟨 SUPERB SATURDAY STREAM 🟨](https://twitch.tv/Jynxzi)** by **Jynxzi**<br>27,627명 시청  - Just Chatting
 
-**3.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_ravshann-320x180.jpg)](https://twitch.tv/RavshanN)
-**[🔴 ВПЕРВЫЕ СМОТРЮ "СЛОВО ПАЦАНА: КРОВЬ НА АСФАЛЬТЕ" СЕРИЯ 2 !тг !бб !yota](https://twitch.tv/RavshanN)** by **RavshanN**<br>20,834명 시청  - Just Chatting
+**3.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_leb1ga-320x180.jpg)](https://twitch.tv/Leb1ga)
+**[🎄НОВОРІЧНА АЛКО МАФІЯ!!!!](https://twitch.tv/Leb1ga)** by **Leb1ga**<br>25,247명 시청  - Just Chatting
 
-**4.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_battlestategames-320x180.jpg)](https://twitch.tv/BattlestateGames)
-**[TarkovTV Live](https://twitch.tv/BattlestateGames)** by **BattlestateGames**<br>18,085명 시청  - Escape from Tarkov
+**4.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_anarabdullaev-320x180.jpg)](https://twitch.tv/anarabdullaev)
+**[Украшаем елочку и кукинг /w Огр Эксити Лера Вика](https://twitch.tv/anarabdullaev)** by **anarabdullaev**<br>24,213명 시청  - IRL
 
-**5.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_sasatikk-320x180.jpg)](https://twitch.tv/sasatikk)
-**[Tarkov 1.4.0.ワイプきｔらああああああああああ](https://twitch.tv/sasatikk)** by **sasatikk**<br>15,737명 시청  - Escape from Tarkov
+**5.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_dangerlyoha-320x180.jpg)](https://twitch.tv/dangerlyoha)
+**[😎🤙🏿 рибки рибки + охота на азиаточек нью фреш парт надеюсь кто-то даст (someone give me)](https://twitch.tv/dangerlyoha)** by **dangerlyoha**<br>23,803명 시청  - Too Hot to Be True
 
 
 ---
-: 마지막 업데이트: 2026-12-26 15:26 UTC
+: 마지막 업데이트: 2026-12-26 19:50 UTC
 
 Powered by [Twitch API](https://dev.twitch.tv/docs/api/reference) · 자동화 봇
