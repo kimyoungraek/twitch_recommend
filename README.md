@@ -1,22 +1,22 @@
 # : 실시간 트위치 시청자수 Top 5
 
 **1.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_rtainjapan-320x180.jpg)](https://twitch.tv/RTAinJapan)
-**[Bomb Rush Cyberfunk : RTA in Japan Winter 2026](https://twitch.tv/RTAinJapan)** by **RTAinJapan**<br>25,501명 시청  - Bomb Rush Cyberfunk
+**[クライムクラッカーズ : RTA in Japan Winter 2026](https://twitch.tv/RTAinJapan)** by **RTAinJapan**<br>28,394명 시청  - Crime Crackers
 
-**2.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_hasanabi-320x180.jpg)](https://twitch.tv/HasanAbi)
-**[🗽SOCIALISTMAS🗽BANANAPEELS🗽2026 BESTS AND WORSTS🗽CHUDWATCH🗽HOLIDAY HASSY🗽](https://twitch.tv/HasanAbi)** by **HasanAbi**<br>20,808명 시청  - Just Chatting
+**2.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_jasontheween-320x180.jpg)](https://twitch.tv/jasontheween)
+**[🎄MERRY🎄CHRISTMAS🎄BACK IN THE AGG🎄WHO WANNA GET BLESSED🎄ARLINGTON🎄SOB🎄](https://twitch.tv/jasontheween)** by **jasontheween**<br>12,294명 시청  - Just Chatting
 
-**3.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_kato_junichi0817-320x180.jpg)](https://twitch.tv/加藤純一うん〇ちゃん)
-**[今日は忘年会なので休みです放送](https://twitch.tv/加藤純一うん〇ちゃん)** by **加藤純一うん〇ちゃん**<br>15,943명 시청  - Just Chatting
+**3.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_summit1g-320x180.jpg)](https://twitch.tv/summit1g)
+**[chillin - !journey for %10 off - !starforge @StarforgeSystems](https://twitch.tv/summit1g)** by **summit1g**<br>11,992명 시청  - Just Chatting
 
-**4.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_jerma985-320x180.jpg)](https://twitch.tv/Jerma985)
-**[Christmas Day Commercial Coffee Day](https://twitch.tv/Jerma985)** by **Jerma985**<br>15,523명 시청  - Just Chatting
+**4.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_supertf-320x180.jpg)](https://twitch.tv/supertf)
+**[MERRY CHRISTMAS!!! HOLIDAY CHEER AND JOY IS UPON US LETS CELEBRATE AND HAVE POSI VIBES!!! ^_^](https://twitch.tv/supertf)** by **supertf**<br>10,505명 시청  - Deadlock
 
-**5.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_moonmoon-320x180.jpg)](https://twitch.tv/MOONMOON)
-**[A Very Mario Christmas](https://twitch.tv/MOONMOON)** by **MOONMOON**<br>13,871명 시청  - Super Mario Maker 2
+**5.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_gingy-320x180.jpg)](https://twitch.tv/Gingy)
+**[🌸MERRY CHRISTMAS!🌸 New !Discord](https://twitch.tv/Gingy)** by **Gingy**<br>8,246명 시청  - Goose Goose Duck
 
 
 ---
-: 마지막 업데이트: 2026-12-26 01:57 UTC
+: 마지막 업데이트: 2026-12-26 08:10 UTC
 
 Powered by [Twitch API](https://dev.twitch.tv/docs/api/reference) · 자동화 봇
