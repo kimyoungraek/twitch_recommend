@@ -1,22 +1,22 @@
 # : 실시간 트위치 시청자수 Top 5
 
-**1.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_rtainjapan-320x180.jpg)](https://twitch.tv/RTAinJapan)
-**[ザ・キングオブドラゴンズ : RTA in Japan Winter 2026](https://twitch.tv/RTAinJapan)** by **RTAinJapan**<br>19,388명 시청  - The King of Dragons
+**1.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_leb1ga-320x180.jpg)](https://twitch.tv/Leb1ga)
+**[💥СТРІМ З ЛІДОЮ ЛІ](https://twitch.tv/Leb1ga)** by **Leb1ga**<br>51,253명 시청  - Just Chatting
 
-**2.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_stylishnoob4-320x180.jpg)](https://twitch.tv/stylishnoob4)
-**[タルタル](https://twitch.tv/stylishnoob4)** by **stylishnoob4**<br>16,222명 시청  - Escape from Tarkov
+**2.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_zackrawrr-320x180.jpg)](https://twitch.tv/zackrawrr)
+**[[DROPS ON] IM BACK--CUBA RIPBOZO ALL NEWS+VIBECODING +FOREVER WOW BIG DAY HUGE DRAMA NEW GAMES BIG NEWS !restedXP| @asmongold247](https://twitch.tv/zackrawrr)** by **zackrawrr**<br>45,518명 시청  - Just Chatting
 
-**3.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_indegnasen0706-320x180.jpg)](https://twitch.tv/布団ちゃんと申します)
-**[今日こそ進撃の続きをバッコリしたいと思うてます、放送！](https://twitch.tv/布団ちゃんと申します)** by **布団ちゃんと申します**<br>15,574명 시청  - Just Chatting
+**3.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_hasanabi-320x180.jpg)](https://twitch.tv/HasanAbi)
+**[🗽US BOMBED HAVANA FOR RC PLANES🗽 TRUMP LOVES DEATH 🗽 GUSANOWATCH🗽 CHIP-FOR-TAT! CHINESE TRADE WAR BACK ON🗽](https://twitch.tv/HasanAbi)** by **HasanAbi**<br>42,283명 시청  - Just Chatting
 
-**4.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_sasatikk-320x180.jpg)](https://twitch.tv/sasatikk)
-**[[DROPS] 2日目ダブルサーチうおおおおお Escape From Tarkov](https://twitch.tv/sasatikk)** by **sasatikk**<br>13,726명 시청  - Escape from Tarkov
+**4.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_jynxzi-320x180.jpg)](https://twitch.tv/Jynxzi)
+**[[728/730] ♟️ WILL I REACH 700 ELO IN CHESS ♟️](https://twitch.tv/Jynxzi)** by **Jynxzi**<br>31,171명 시청  - Chess
 
-**5.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_summit1g-320x180.jpg)](https://twitch.tv/summit1g)
-**[chillin - !journey for %10 off - !starforge @StarforgeSystems](https://twitch.tv/summit1g)** by **summit1g**<br>11,453명 시청  - World of Warcraft
+**5.** [![thumb](https://static-cdn.jtvnw.net/previews-ttv/live_user_juniorstar-320x180.jpg)](https://twitch.tv/JuniorStar)
+**[GTA VI вино, секс и люся. 4 глава](https://twitch.tv/JuniorStar)** by **JuniorStar**<br>23,356명 시청  - Grand Theft Auto VI
 
 
 ---
-: 마지막 업데이트: 2026-12-28 09:07 UTC
+: 마지막 업데이트: 2026-12-28 20:30 UTC
 
 Powered by [Twitch API](https://dev.twitch.tv/docs/api/reference) · 자동화 봇
